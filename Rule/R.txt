@@ -1,5 +1,5 @@
 # 极简去广告 -> REJECT
-# Surge RULE-SET | 2026/11/28 (共 262 条 全内存)
+# Surge RULE-SET | 2026/11/28 (共 264 条 全内存)
 DOMAIN-SUFFIX,1rtb.com
 DOMAIN-SUFFIX,1rtb.net
 DOMAIN-SUFFIX,2mdn.net
@@ -27,6 +27,7 @@ DOMAIN-SUFFIX,adcolony.com
 DOMAIN-SUFFIX,addata.jd.com
 DOMAIN-SUFFIX,adfilter.imtt.qq.com
 DOMAIN-SUFFIX,adjust.com
+DOMAIN-SUFFIX,adjust.net.in
 DOMAIN-SUFFIX,adkwai.com
 DOMAIN-SUFFIX,admaster.com.cn
 DOMAIN-SUFFIX,admob.com
@@ -208,6 +209,7 @@ DOMAIN-SUFFIX,pglstatp-toutiao.com
 DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN-SUFFIX,pkoplink.com
 DOMAIN-SUFFIX,pos.baidu.com
+DOMAIN-SUFFIX,posthog.com
 DOMAIN-SUFFIX,promotion-partner.kuaishou.com
 DOMAIN-SUFFIX,proxy.advp.apple.com
 DOMAIN-SUFFIX,qchannel03.cn
