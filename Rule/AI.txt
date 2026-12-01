@@ -1,5 +1,5 @@
 # AI 专用分流 -> AI
-# Surge RULE-SET | 2026/11/28 (共 95 条 全内存)
+# Surge RULE-SET | 2026/12/01 (共 102 条 全内存)
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com
@@ -12,9 +12,11 @@ DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antigravity.googleapis.com
 DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com
 DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com
+DOMAIN-SUFFIX,autopush-cloudcode-pa.sandbox.googleapis.com
 DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,cerebras.ai
 DOMAIN-SUFFIX,character.ai
@@ -26,6 +28,7 @@ DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claude.dev
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,cohere.com
@@ -38,6 +41,7 @@ DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursorvm.com
 DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN-SUFFIX,deepl.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,elevenlabs.io
@@ -75,7 +79,9 @@ DOMAIN-SUFFIX,notebooklm.googleapis.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oauth2.googleapis.com
 DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,one.google.com
 DOMAIN-SUFFIX,open.ai
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openrouter.ai
@@ -83,6 +89,7 @@ DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
